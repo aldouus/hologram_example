@@ -23,7 +23,7 @@ defmodule HologramExampleWeb.Endpoint do
     at: "/",
     from: :hologram_example,
     gzip: false,
-    only: HologramExampleWeb.static_paths()
+    only: ["hologram" | HologramExampleWeb.static_paths()]
 
   # Code reloading can be explicitly enabled under the
   # :code_reloader configuration of your endpoint.
@@ -47,5 +47,6 @@ defmodule HologramExampleWeb.Endpoint do
   plug Plug.MethodOverride
   plug Plug.Head
   plug Plug.Session, @session_options
+  plug Hologram.Router
   plug HologramExampleWeb.Router
 end

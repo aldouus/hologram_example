@@ -9,7 +9,8 @@ module.exports = {
   content: [
     "./js/**/*.js",
     "../lib/hologram_example_web.ex",
-    "../lib/hologram_example_web/**/*.*ex"
+    "../lib/hologram_example_web/**/*.*ex",
+    "../app/**/*.*ex",
   ],
   theme: {
     extend: {
